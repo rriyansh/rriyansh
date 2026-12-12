@@ -30,6 +30,21 @@ Hey, I'm **Reyansh** — a Computer Science student who enjoys building full-sta
 
 <hr />
 
+### Featured AI engineering projects
+
+| Project | What it is for |
+| --- | --- |
+| [LLM Cost Router](https://github.com/rriyansh/llm-cost-router) | Reduce unnecessary LLM API calls with semantic caching and route simple requests to a lower-cost model. |
+| [MCP API Bridge](https://github.com/rriyansh/mcp-api-bridge) | Work in progress: generate MCP tools from OpenAPI REST endpoints and expose local MCP tools over HTTP. |
+| [Local RAG Pipeline Visualizer](https://github.com/rriyansh/Local-Rag-Pipeline-Visualizer) | Understand how a local document goes from ingestion and chunking to retrieval and a cited answer. |
+| [Hybrid RAG with Reranking](https://github.com/rriyansh/hybrid-rag-with-reranking) | Combine BM25 keyword search, vector search and reranking for document question answering. |
+| [ResoAgent](https://github.com/rriyansh/RAG-Assistant) | Search and ask questions across documents with source citations. |
+| [SLM Invoice JSON Extractor](https://github.com/rriyansh/slm-invoice-json-extractor-lora) | Convert invoice text into validated JSON with Ollama and Pydantic; includes experimental LoRA training. |
+
+[Read the project case studies](https://iamreyansh.online/#projects) for implementation notes, use cases and verified limits.
+
+<hr />
+
 ### Tech Stack
 
 **Languages**
