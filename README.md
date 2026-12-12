@@ -18,6 +18,8 @@
   </p>
 </div>
 
+![Project map covering document intelligence, AI infrastructure and web tools](docs/media/project-map.svg)
+
 <hr />
 
 ### About Me
@@ -44,6 +46,16 @@ Hey, I'm **Reyansh** — a Computer Science student who enjoys building full-sta
 [Read the project case studies](https://iamreyansh.online/#projects) for implementation notes, use cases and verified limits.
 
 <hr />
+
+### Other public projects
+
+| Project | Start here |
+| --- | --- |
+| [MotionWeb](https://github.com/rriyansh/MotionWeb) | Preview and export HTML/CSS motion graphics to MP4. [Source beta](https://github.com/rriyansh/MotionWeb/releases/tag/v1.0.0-beta.1). |
+| [Mac Agent](https://github.com/rriyansh/macagent) | Run a local Ollama assistant on a Mac you control. Follow the private-network setup. |
+| [CRÈME Coffee & Bakery](https://github.com/rriyansh/cremecake) | Explore the Next.js café site, menu and visitor information. |
+
+Start with a project's diagram for the request flow, then check setup and the limits before trying a live integration.
 
 ### Tech Stack
 
