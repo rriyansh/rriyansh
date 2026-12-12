@@ -2,11 +2,19 @@
 
 **AI systems engineer & full-stack developer**
 
-I build document Q&A systems with traceable sources, tools that reduce unnecessary LLM calls, and web apps that make those workflows easy to use. I work mainly in Python and TypeScript, and document what each project does, how to run it, and where its limits are.
+I build document Q&A systems with traceable sources, tools that reduce unnecessary LLM calls, and web apps that make those workflows easy to use. I also build small CLI tools that catch broken releases and make CI results easier to act on. I work mainly in Python and TypeScript, and document what each project does, how to run it, and where its limits are.
 
 [Portfolio](https://iamreyansh.online/) · [Technical case studies](https://iamreyansh.online/projects) · [LinkedIn](https://www.linkedin.com/in/rriyansh) · [Email](mailto:riyanshs@proton.me)
 
 ![Project map: document intelligence, AI infrastructure and web tools](docs/media/project-map.svg)
+
+## Developer tools
+
+| Project | Purpose |
+| --- | --- |
+| [Packgate](https://github.com/rriyansh/packgate#readme) | Check the files inside npm tarballs, Python wheels, and ZIPs before publishing; compare package contents in CI without extracting them. |
+| [JUnit Triage](https://github.com/rriyansh/junit-triage#readme) | Compare JUnit XML reports to spot new test failures and changed failure signatures. [v0.2.0](https://github.com/rriyansh/junit-triage/releases/tag/v0.2.0) includes a native GitHub Action. |
+| [MCP API Bridge](https://github.com/rriyansh/mcp-api-bridge) | A local tooling project for turning existing API definitions into MCP tool descriptions. |
 
 ## Selected projects
 
@@ -19,7 +27,7 @@ I build document Q&A systems with traceable sources, tools that reduce unnecessa
 | [Invoice JSON Extractor](https://github.com/rriyansh/slm-invoice-json-extractor-lora#architecture-preview) | Turn invoice text into validated JSON with Ollama and Pydantic. Includes an experimental LoRA workflow. |
 | [Mac Agent](https://github.com/rriyansh/macagent) | Run a local Ollama assistant on a Mac you control, with a mobile web interface. |
 
-Also exploring [MCP API Bridge](https://github.com/rriyansh/mcp-api-bridge) (design and scaffolding), and building the [Local RAG Pipeline Visualizer](https://github.com/rriyansh/Local-Rag-Pipeline-Visualizer) as an educational prototype. The [CRÈME café site](https://github.com/rriyansh/cremecake) is a separate example of my Next.js web work.
+I'm also building the [Local RAG Pipeline Visualizer](https://github.com/rriyansh/Local-Rag-Pipeline-Visualizer) as an educational prototype. The [CRÈME café site](https://github.com/rriyansh/cremecake) is a separate example of my Next.js web work.
 
 ## Open-source contributions
 
