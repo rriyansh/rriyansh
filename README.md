@@ -2,42 +2,35 @@
 
 **AI systems engineer & full-stack developer**
 
-I build document Q&A systems with traceable sources, tools that reduce unnecessary LLM calls, and web apps that make those workflows easy to use. I also build small CLI tools that catch broken releases and make CI results easier to act on. I work mainly in Python and TypeScript, and document what each project does, how to run it, and where its limits are.
+I build local-first tools for working with AI, debugging CI and creating developer-facing demos. My projects include document Q&A with traceable citations, tooling that cuts unnecessary model calls, and browser workflows that turn source files into something people can use.
 
 [Portfolio](https://iamreyansh.online/) · [Technical case studies](https://iamreyansh.online/projects) · [LinkedIn](https://www.linkedin.com/in/rriyansh) · [Email](mailto:riyanshs@proton.me)
 
 ![Project map: document intelligence, AI infrastructure and web tools](docs/media/project-map.svg)
 
-## Developer tools
+## Start here
 
-| Project | Purpose |
-| --- | --- |
-| [Packgate](https://github.com/rriyansh/packgate#readme) | Check the files inside npm tarballs, Python wheels, and ZIPs before publishing; compare package contents in CI without extracting them. |
-| [JUnit Triage](https://github.com/rriyansh/junit-triage#readme) | Compare JUnit XML reports to spot new test failures and changed failure signatures. [v0.2.0](https://github.com/rriyansh/junit-triage/releases/tag/v0.2.0) includes a native GitHub Action. |
-| [MCP API Bridge](https://github.com/rriyansh/mcp-api-bridge) | A local tooling project for turning existing API definitions into MCP tool descriptions. |
+| Project | What it helps you do | Latest release in this showcase |
+| --- | --- | --- |
+| [MotionWeb](https://github.com/rriyansh/MotionWeb#readme) | Edit HTML/CSS animations, scrub the timeline and render MP4, WebM, GIF or PNG frames locally. Editing and export do not need an AI key. | [v1.0.0](https://github.com/rriyansh/MotionWeb/releases/tag/v1.0.0) |
+| [Open Agent Skills](https://github.com/rriyansh/open-agent-skills#readme) | Review and install Markdown playbooks one at a time instead of replacing a project's agent instructions. The local CLI supports filterable JSON output. | [v0.2.0](https://github.com/rriyansh/open-agent-skills/releases/tag/v0.2.0) |
+| [JUnit Triage](https://github.com/rriyansh/junit-triage#readme) | Compare JUnit XML reports to separate new and known failures. The GitHub Action can emit a count-only job summary. | [v2.1.0](https://github.com/rriyansh/junit-triage/releases/tag/v2.1.0) |
+| [Packgate](https://github.com/rriyansh/packgate#readme) | Check and compare npm tarballs, Python wheels and ZIP files without extracting them. | [v0.2.0](https://github.com/rriyansh/packgate/releases/tag/v0.2.0) |
+| [MCP API Bridge](https://github.com/rriyansh/mcp-api-bridge#readme) | Turn existing OpenAPI, Postman, REST manifest or GraphQL definitions into MCP tools without paying for an LLM call. | [v0.1.1](https://github.com/rriyansh/mcp-api-bridge/releases/tag/v0.1.1) |
+| [Local RAG Pipeline Visualizer](https://github.com/rriyansh/Local-Rag-Pipeline-Visualizer#readme) | Inspect how ingestion, chunking and retrieval affect answers in an educational RAG prototype. | [v0.1.0](https://github.com/rriyansh/Local-Rag-Pipeline-Visualizer/releases/tag/v0.1.0) |
 
-## Selected projects
+## Applied AI and web projects
 
-| Project | Purpose |
-| --- | --- |
-| [LLM Cost Router](https://github.com/rriyansh/llm-cost-router#architecture-preview) | Reuse semantically similar answers and route requests between fast and reasoning models. |
-| [Reso Agent](https://github.com/rriyansh/RAG-Assistant) | Ask questions across documents and open the source pages behind an answer. |
-| [Hybrid RAG with Reranking](https://github.com/rriyansh/hybrid-rag-with-reranking#architecture-preview) | Combine BM25, vector search and reranking for PDF Q&A with page citations. |
-| [MotionWeb](https://github.com/rriyansh/MotionWeb#editor-preview) | Preview HTML/CSS animations and export MP4 using Chromium and FFmpeg. [Source beta](https://github.com/rriyansh/MotionWeb/releases/tag/v1.0.0-beta.1). |
-| [Invoice JSON Extractor](https://github.com/rriyansh/slm-invoice-json-extractor-lora#architecture-preview) | Turn invoice text into validated JSON with Ollama and Pydantic. Includes an experimental LoRA workflow. |
-| [Mac Agent](https://github.com/rriyansh/macagent) | Run a local Ollama assistant on a Mac you control, with a mobile web interface. |
-
-I'm also building the [Local RAG Pipeline Visualizer](https://github.com/rriyansh/Local-Rag-Pipeline-Visualizer) as an educational prototype. The [CRÈME café site](https://github.com/rriyansh/cremecake) is a separate example of my Next.js web work.
+- **[Reso Agent](https://github.com/rriyansh/RAG-Assistant):** Ask questions across documents and open the source pages behind an answer.
+- **[Hybrid RAG with Reranking](https://github.com/rriyansh/hybrid-rag-with-reranking):** Combine BM25, vector search and reranking for PDF Q&A with page citations.
+- **[LLM Cost Router](https://github.com/rriyansh/llm-cost-router):** Route requests between fast and reasoning models and reuse semantically similar answers.
+- **[Invoice JSON Extractor](https://github.com/rriyansh/slm-invoice-json-extractor-lora):** Convert invoice text to validated JSON with Ollama and Pydantic; includes an experimental LoRA workflow, not a trained artifact.
+- **[Mac Agent](https://github.com/rriyansh/macagent):** Run a local Ollama assistant on a Mac you control, with a mobile web interface.
+- **[CRÈME café website](https://github.com/rriyansh/cremecake):** A Next.js café site with a filterable menu and a table inquiry handoff.
 
 ## Open-source contributions
 
-- **[Arrow #1433](https://github.com/arrow-py/arrow/pull/1433):** Proposed a fix for past times being labeled as future when multi-unit formatting rounds every displayed unit to zero. Includes English and Hebrew regression tests.
+- **[Coven Code #657](https://github.com/OpenCoven/coven-code/pull/657):** Proposed checking a fixed base commit so the merge-readiness command can detect a base update instead of reporting a misleading result.
+- **[Arrow #1433](https://github.com/arrow-py/arrow/pull/1433):** Proposed a correction for past times being labeled as future when multi-unit formatting rounds displayed units to zero.
 
-## Tools I use
-
-**Languages:** Python, TypeScript, JavaScript and SQL  
-**Web:** FastAPI, React, Next.js, Vite and Tailwind CSS  
-**AI and data:** Ollama, Pydantic, Chroma, Qdrant and BM25  
-**Delivery:** GitHub Actions, Cloudflare Workers and Vercel
-
-For a deeper look at implementation tradeoffs, see the [case studies](https://iamreyansh.online/projects). For collaboration, [send me an email](mailto:riyanshs@proton.me).
+**Stack:** Python, TypeScript, FastAPI, React, Next.js, Ollama, Chroma, Qdrant and GitHub Actions.
