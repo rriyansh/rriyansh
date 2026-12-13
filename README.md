@@ -1,13 +1,22 @@
-# Reyansh Dixit
+<h1 align="center">Reyansh Dixit</h1>
 
-**AI Engineer & Full-Stack Developer** · Faridabad, Haryana, India
+<p align="center">
+  <strong>AI Engineer &amp; Full-Stack Developer</strong><br>
+  Faridabad, Haryana, India
+</p>
 
-B.Tech in Computer Science and Engineering at Rawal Institute of Engineering and Technology, affiliated with J.C. Bose University of Science and Technology, YMCA.
+<p align="center">
+  <a href="https://iamreyansh.online/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/rriyansh">LinkedIn</a> ·
+  <a href="https://github.com/rriyansh">GitHub</a> ·
+  <a href="https://www.instagram.com/f4reyansh/">Instagram</a> ·
+  <a href="https://x.com/folsriyansh">X</a> ·
+  <a href="mailto:riyanshs@proton.me">Email</a>
+</p>
 
-I build local-first AI agents, document retrieval systems with sources you can inspect, and motion editors that run in the browser. I also build CLI and MCP tools that make everyday development and release work easier to verify.
+B.Tech CSE student at Rawal Institute of Engineering and Technology, affiliated with J.C. Bose University of Science and Technology, YMCA.
 
-[Portfolio](https://iamreyansh.online/) · [LinkedIn](https://www.linkedin.com/in/rriyansh) · [Email](mailto:riyanshs@proton.me) · [GitHub](https://github.com/rriyansh)  
-[Instagram](https://www.instagram.com/f4reyansh/) · [X](https://x.com/folsriyansh)
+I build local-first AI agents, citation-backed document retrieval, and browser motion editors. I also build CLI and MCP tools that make development and releases easier to verify.
 
 ## Selected engineering work
 
@@ -22,7 +31,7 @@ I build local-first AI agents, document retrieval systems with sources you can i
 
 ## Core stack
 
-- **Languages and runtimes:** Python, TypeScript, Node.js
-- **Web and APIs:** React, Next.js, FastAPI
-- **AI and data:** Ollama, Supabase
-- **Testing and delivery:** Playwright, Docker, GitHub Actions
+<p>
+  <img src="docs/media/stack-strip.svg" width="640" alt="Python, TypeScript, JavaScript, React, Next.js, FastAPI, Node.js, Docker, Playwright, Ollama, Supabase, and GitHub Actions">
+</p>
+
