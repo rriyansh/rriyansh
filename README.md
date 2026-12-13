@@ -8,6 +8,18 @@ I build local-first tools for working with AI, debugging CI and creating develop
 
 ![Project map: document intelligence, AI infrastructure and web tools](docs/media/project-map.svg)
 
+## Quickstart & Run Commands
+
+This is the GitHub profile README, not a runnable app. GitHub renders it automatically; there is no dependency install, environment setup, backend, or frontend server.
+
+```bash
+git clone https://github.com/rriyansh/rriyansh.git
+cd rriyansh
+cat README.md
+```
+
+For the runnable projects, use their own setup guides below.
+
 ## Start here
 
 | Project | What it helps you do | Latest release in this showcase |
