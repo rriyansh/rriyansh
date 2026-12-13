@@ -1,24 +1,41 @@
 # Reyansh Dixit
 
-**AI Engineer & Full-Stack Developer** · Faridabad, Haryana, India
+**AI Engineer & Full-Stack Developer** · Faridabad, India
 
-I build local-first AI agents, citation-backed retrieval systems, and web apps that turn technical workflows into tools people can use. I study Computer Science and Engineering at Rawal Institute of Engineering and Technology (affiliated with J.C. Bose University of Science and Technology, YMCA).
+I build local-first AI tools, retrieval systems with sources you can inspect, and browser apps that make technical work easier to see and use. I’m studying B.Tech CSE at Rawal Institute of Engineering and Technology (J.C. Bose University, YMCA).
 
-[Portfolio](https://iamreyansh.online/) · [LinkedIn](https://www.linkedin.com/in/rriyansh) · [Email](mailto:riyanshs@proton.me)
+[Portfolio](https://iamreyansh.online/) · [LinkedIn](https://www.linkedin.com/in/rriyansh) · [Instagram](https://www.instagram.com/f4reyansh/) · [X](https://x.com/folsriyansh) · [Email](mailto:riyanshs@proton.me)
 
-## Featured projects
+## See the tools run
 
-| Project | What it does |
+![Terminal playback: JUnit Triage compares two reports, Packgate checks a release archive, and MCP API Bridge inspects a local OpenAPI schema.](docs/media/terminal-showcase.gif)
+
+The terminal replays real CLI output captured with synthetic fixtures. No hosted credentials are required. [Commands and full output](docs/media/terminal-transcript.txt).
+
+## Project workbench
+
+| Project | What you can do |
 | --- | --- |
-| [RAG Assistant](https://github.com/rriyansh/RAG-Assistant) | Ask questions across documents and inspect the source pages behind each answer. |
-| [MotionWeb](https://github.com/rriyansh/MotionWeb) | Edit and scrub HTML/CSS motion scenes, then export video, image sequences, or standalone code. |
-| [Mac Agent](https://github.com/rriyansh/macagent) | Run an Ollama assistant on your Mac with an approval-gated tool layer and an optional private phone interface. |
-| [JUnit Triage](https://github.com/rriyansh/junit-triage) | Compare JUnit XML reports and gate CI on new failures using a Python CLI or GitHub Action. |
-| [Packgate](https://github.com/rriyansh/packgate) | Check and diff build archives before publishing, without extracting them. |
-| [CRÈME](https://github.com/rriyansh/cremecake) · [Live site](https://cremecake.vercel.app) | A Next.js café website with a browsable menu and a reservation inquiry flow. |
+| [RAG Assistant](https://github.com/rriyansh/RAG-Assistant) | Ask questions about documents, inspect cited pages, and keep company knowledge separate. [Setup](https://github.com/rriyansh/RAG-Assistant#quickstart--run-commands) |
+| [MotionWeb](https://github.com/rriyansh/MotionWeb) | Edit and scrub HTML/CSS scenes, then export MP4, WebM, GIF, PNG frames, or standalone code. [Setup](https://github.com/rriyansh/MotionWeb#quickstart--run-commands) |
+| [JUnit Triage](https://github.com/rriyansh/junit-triage) | Compare JUnit XML and fail CI only on the regressions you choose to gate. [Install](https://github.com/rriyansh/junit-triage#quickstart--run-commands) |
+| [Packgate](https://github.com/rriyansh/packgate) | Diff release archives and check that required files ship, without extracting them. [Install](https://github.com/rriyansh/packgate#quickstart) |
+| [MCP API Bridge](https://github.com/rriyansh/mcp-api-bridge) | Turn existing API definitions into local MCP tools without an LLM API key. [Install](https://github.com/rriyansh/mcp-api-bridge#quickstart--run-commands) |
+| [Open Agent Skills](https://github.com/rriyansh/open-agent-skills) | Inspect and install practical agent instructions without replacing a project’s existing guidance. [Install](https://github.com/rriyansh/open-agent-skills#quickstart-pick-a-task) |
 
-**Also building:** [MCP API Bridge](https://github.com/rriyansh/mcp-api-bridge) turns existing API specs into MCP tools without an LLM call. [Open Agent Skills](https://github.com/rriyansh/open-agent-skills) makes agent playbooks easy to inspect and install one at a time.
+### Try the CLIs
 
-**Core stack:** Python, TypeScript, Next.js, FastAPI, React, Playwright, Ollama, and Supabase.
+```sh
+python -m pip install 'https://github.com/rriyansh/junit-triage/archive/refs/tags/v2.1.0.tar.gz'
+python -m pip install 'git+https://github.com/rriyansh/packgate.git@v0.2.0'
+python -m pip install 'git+https://github.com/rriyansh/mcp-api-bridge.git@v0.1.1'
+npx --yes --package='git+https://github.com/rriyansh/open-agent-skills.git#v0.2.0' open-agent-skills --help
+```
 
-**Open-source work:** [Arrow #1433](https://github.com/arrow-py/arrow/pull/1433) and [Coven Code #657](https://github.com/OpenCoven/coven-code/pull/657).
+For the web apps, run `npm ci --ignore-scripts && npm run dev` in a MotionWeb checkout or follow the RAG Assistant environment setup before `docker compose up --build api frontend`.
+
+## Stack
+
+![Python, TypeScript, JavaScript, React, Next.js, FastAPI, Node.js, Docker, Playwright, Ollama, Supabase and GitHub Actions](docs/media/stack-strip.svg)
+
+See [all repositories](https://github.com/rriyansh?tab=repositories) to find something worth starring, or [follow my work](https://github.com/rriyansh).
