@@ -1,7 +1,7 @@
 <h1 align="center">Reyansh Dixit</h1>
 
 <p align="center">
-  <strong>AI Engineer &amp; Full-Stack Developer</strong><br>
+  <img src="docs/media/typing-heading.svg" width="560" alt="AI Engineer and Full-Stack Developer. Local-first AI agents, RAG systems, browser motion, CLI and MCP tools."><br>
   Faridabad, Haryana, India
 </p>
 
