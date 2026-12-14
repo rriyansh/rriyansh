@@ -36,6 +36,12 @@ I build local-first AI agents, citation-backed document retrieval, and browser m
 - **[Packgate](https://github.com/rriyansh/packgate)** · [v0.2.0](https://github.com/rriyansh/packgate/releases/tag/v0.2.0)
   Check and compare release archives without extracting them. **Stack:** Python, CLI, CI/CD.
 
+## Start with the problem you’re solving
+
+- **A pull request went green, but a test may have disappeared.** Start with the [JUnit Triage case study](https://iamreyansh.online/projects/junit-triage): it explains how to compare results against a baseline rather than relying on the final failure count.
+- **An existing API needs to be available as tools.** Start with the [MCP API Bridge case study](https://iamreyansh.online/projects/mcp-api-bridge) and inspect the generated tool catalog before connecting a client.
+- **An animation needs to stay editable after export.** See the [MotionWeb case study](https://iamreyansh.online/projects/motionweb) for the scene-to-timeline-to-render workflow.
+
 ## Core stack
 
 <p>
