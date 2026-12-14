@@ -32,3 +32,20 @@
 | [MotionWeb #33](https://github.com/rriyansh/MotionWeb/issues/33) | enhancement | Open |
 
 11 labeled entries belong to private repositories and are not reproduced in this public log.
+
+## 2026-12-14 — Phase 1, first batch
+
+Opened 10 independently tested, single-commit fixes across 10 owned repositories. Zero merges at this checkpoint; no production push and no branch-protection changes. GitHub search still returned 111 authored merged PRs. This is not the private badge counter.
+
+| Repo | PR | Change type | Head | Merged date |
+| --- | --- | --- | --- | --- |
+| junit-triage | [#22](https://github.com/rriyansh/junit-triage/pull/22) | Async stack-frame normalization | `442b8a5` | Not merged |
+| packgate | [#8](https://github.com/rriyansh/packgate/pull/8) | CLI strip-count validation | `f2a7894` | Not merged |
+| open-agent-skills | [#16](https://github.com/rriyansh/open-agent-skills/pull/16) | CRLF note deduplication | `bcf8325` | Not merged |
+| hybrid-rag-with-reranking | [#17](https://github.com/rriyansh/hybrid-rag-with-reranking/pull/17) | Chat-provider failover | `409f04a` | Not merged |
+| llm-cost-router | [#20](https://github.com/rriyansh/llm-cost-router/pull/20) | Provider response validation | `4722e87` | Not merged |
+| mcp-api-bridge | [#14](https://github.com/rriyansh/mcp-api-bridge/pull/14) | OpenAPI and Swagger parameter help | `9bcebd3` | Not merged |
+| RAG-Assistant | [#45](https://github.com/rriyansh/RAG-Assistant/pull/45) | Overlap-only tail removal | `08ae39c` | Not merged |
+| Local-Rag-Pipeline-Visualizer | [#11](https://github.com/rriyansh/Local-Rag-Pipeline-Visualizer/pull/11) | Reindex self-test ordering | `01e3cda` | Not merged |
+| MotionWeb | [#39](https://github.com/rriyansh/MotionWeb/pull/39) | Default GIF frame rate | `8870b3d` | Not merged |
+| slm-invoice-json-extractor-lora | [#10](https://github.com/rriyansh/slm-invoice-json-extractor-lora/pull/10) | Invoice total validation | `be77ee0` | Not merged |
