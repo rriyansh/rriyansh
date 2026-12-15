@@ -23,7 +23,7 @@ I build local-first AI agents, citation-backed document retrieval, and browser m
 
 ## Selected engineering work
 
-- **[RAG Assistant](https://github.com/rriyansh/RAG-Assistant)** · [Mobile builds](https://github.com/rriyansh/RAG-Assistant/releases/tag/mobile-38-1)
+- **[RAG Assistant](https://github.com/rriyansh/RAG-Assistant)** · [Desktop builds](https://github.com/rriyansh/RAG-Assistant/releases/tag/v2.1.0) · [Mobile builds](https://github.com/rriyansh/RAG-Assistant/releases/tag/mobile-38-1)
   Query documents and inspect cited pages in a workspace. **Stack:** Next.js, FastAPI, Chroma.
 - **[MotionWeb](https://github.com/rriyansh/MotionWeb)** · [v1.0.0](https://github.com/rriyansh/MotionWeb/releases/tag/v1.0.0)
   Edit and scrub HTML/CSS motion scenes, then export video or standalone code. **Stack:** TypeScript, Node.js, Playwright, FFmpeg.
