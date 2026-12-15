@@ -31,6 +31,8 @@ I build local-first AI agents, citation-backed document retrieval, and browser m
   Turn API specifications into local MCP tools without an LLM key. **Stack:** Python, OpenAPI, MCP.
 - **[Open Agent Skills](https://github.com/rriyansh/open-agent-skills)** · [v0.2.0](https://github.com/rriyansh/open-agent-skills/releases/tag/v0.2.0)
   Review and install portable agent playbooks without replacing existing guidance. **Stack:** TypeScript, Node.js, Markdown.
+- **[Hybrid RAG with Reranking](https://github.com/rriyansh/hybrid-rag-with-reranking)** · [Case study](https://iamreyansh.online/projects/hybrid-rag-with-reranking)
+  Compare semantic and keyword retrieval in a live browser trace, then inspect the PDF pages cited in the answer. **Stack:** Python, FastAPI, Qdrant, BM25.
 - **[JUnit Triage](https://github.com/rriyansh/junit-triage)** · [v2.1.0](https://github.com/rriyansh/junit-triage/releases/tag/v2.1.0)
   Compare JUnit XML reports and gate CI on new failures. **Stack:** Python, GitHub Actions.
 - **[Packgate](https://github.com/rriyansh/packgate)** · [v0.2.0](https://github.com/rriyansh/packgate/releases/tag/v0.2.0)
