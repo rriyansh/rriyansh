@@ -24,17 +24,17 @@ I build local-first AI agents, citation-backed document retrieval, and browser m
 ## Selected engineering work
 
 - **[RAG Assistant](https://github.com/rriyansh/RAG-Assistant)** · [Mobile builds](https://github.com/rriyansh/RAG-Assistant/releases/tag/mobile-38-1)
-  Query documents and inspect cited pages in a workspace. **Stack:** Next.js, FastAPI, Chroma.
+  Query documents and inspect cited pages in a workspace. **Stack:** Next.js, React, FastAPI, Chroma, and Capacitor mobile packaging.
 - **[MotionWeb](https://github.com/rriyansh/MotionWeb)** · [v1.0.0](https://github.com/rriyansh/MotionWeb/releases/tag/v1.0.0)
-  Edit and scrub HTML/CSS motion scenes, then export video or standalone code. **Stack:** TypeScript, Node.js, Playwright, FFmpeg.
+  Edit and scrub HTML/CSS motion scenes, then export video or standalone code. **Stack:** TypeScript, Node.js, Express, Playwright, and FFmpeg.
 - **[MCP API Bridge](https://github.com/rriyansh/mcp-api-bridge)** · [v0.1.1](https://github.com/rriyansh/mcp-api-bridge/releases/tag/v0.1.1)
-  Turn API specifications into local MCP tools without an LLM key. **Stack:** Python, OpenAPI, MCP.
+  Turn API specifications into local MCP tools without an LLM key. **Stack:** Python, MCP, JSON Schema, and GraphQL parsing.
 - **[Open Agent Skills](https://github.com/rriyansh/open-agent-skills)** · [v0.2.0](https://github.com/rriyansh/open-agent-skills/releases/tag/v0.2.0)
-  Review and install portable agent playbooks without replacing existing guidance. **Stack:** TypeScript, Node.js, Markdown.
+  Review and install portable agent playbooks without replacing existing guidance. **Stack:** TypeScript, Node.js 22+, and Markdown playbooks.
 - **[JUnit Triage](https://github.com/rriyansh/junit-triage)** · [v2.1.0](https://github.com/rriyansh/junit-triage/releases/tag/v2.1.0)
   Compare JUnit XML reports and gate CI on new failures. **Stack:** Python, GitHub Actions.
 - **[Packgate](https://github.com/rriyansh/packgate)** · [v0.2.0](https://github.com/rriyansh/packgate/releases/tag/v0.2.0)
-  Check and compare release archives without extracting them. **Stack:** Python, CLI, CI/CD.
+  Check and compare release archives without extracting them. **Stack:** Python standard library and a dependency-free CLI.
 
 ## Core stack
 
