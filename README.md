@@ -21,6 +21,8 @@ B.Tech CSE student at Rawal Institute of Engineering and Technology, affiliated 
 
 I build local-first AI agents, citation-backed document retrieval, and browser motion editors. I also build CLI and MCP tools that make development and releases easier to verify.
 
+For a hands-on example, [run Local Text Triage](https://github.com/rriyansh/local-text-triage#run-the-sample). The offline Python demo routes sample tickets and saves uncertain cases separately for review; it needs no API key.
+
 ## Selected engineering work
 
 - **[RAG Assistant](https://github.com/rriyansh/RAG-Assistant)** · [Mobile builds](https://github.com/rriyansh/RAG-Assistant/releases/tag/mobile-38-1)
